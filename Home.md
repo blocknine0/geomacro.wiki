@@ -53,6 +53,9 @@ curl -sS -X POST "[https://geomacro.live/api/v1/payments/usdc-risk-gate](https:/
   -d '{"country_iso3":"IND","category":"GEOPOLITICS","tier":"BASIC","network":"base"}'
 For X Layer (eip155:196), use https://geomacro.live/api/v1/payments/xlayer-risk-gate.
 
+
+
+
 Discovery, Registries & Endpoints
 Website & Store: https://geomacro.live/pricing
 
